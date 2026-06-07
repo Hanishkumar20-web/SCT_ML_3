@@ -31,20 +31,20 @@ The objective is to classify images of cats and dogs using Machine Learning tech
 ---
 
 ## 📂 Dataset
-Dataset Structure:
 
-```text
+The project uses the Microsoft Cats and Dogs image dataset.
+
+Due to file size limitations, the dataset is not included in this repository.
+
+Dataset contains:
+- Cat Images
+- Dog Images
+
+The dataset should be organized as:
+
 PetImages/
-│
 ├── Cat/
-│   ├── 0.jpg
-│   ├── 1.jpg
-│   └── ...
-│
 └── Dog/
-    ├── 0.jpg
-    ├── 1.jpg
-    └── ...
 ```
 
 ---
@@ -118,4 +118,8 @@ Future improvements may include:
 - Data Augmentation
 - Transfer Learning
 - Streamlit Deployment
+
+##  Note
+
+The dataset is not uploaded to this repository because of its large size. Only the source code, notebook, trained model, and project outputs are included.
 
